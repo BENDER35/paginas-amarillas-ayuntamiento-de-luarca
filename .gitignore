@@ -1,0 +1,8 @@
+# Artefactos de compilación (no se versionan)
+java/build/
+java/paginas-amarillas-luarca
+dotnet/**/bin/
+dotnet/**/obj/
+dotnet/publish/
+*.class
+*.zip
