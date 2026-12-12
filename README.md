@@ -150,3 +150,20 @@ MIT — ver [`LICENSE`](LICENSE). Datos públicos consultados en
 [pleno y corporación municipal](https://www.valdes.es/pleno-y-corporacion-municipal)
 (12-12-2026). Este es un proyecto didáctico independiente; ante cualquier
 duda sobre un dato concreto, prevalece la información de la web municipal.
+
+<!-- PLATAFORMAS:INICIO -->
+## Plataformas: Windows · Android (APK) · Termux y espejo GitHub <-> GitLab
+
+| Plataforma | Versión en este repo | Uso |
+|---|---|---|
+| Linux | Programa principal del repo (`java/DatosEmergencia.java`) | Ejecuta el programa como indica el README principal |
+| Windows | `windows/paginas-amarillas-ayuntamiento-de-luarca.cmd` / `windows/paginas-amarillas-ayuntamiento-de-luarca.ps1`, o el proyecto .NET: `dotnet/PaginasAmarillasAytoLuarca/PaginasAmarillasAytoLuarca.csproj` | `powershell -ExecutionPolicy Bypass -File windows\paginas-amarillas-ayuntamiento-de-luarca.ps1 --list` · `windows\paginas-amarillas-ayuntamiento-de-luarca.cmd` |
+| Android (APK) | `android/paginas-amarillas-ayuntamiento-de-luarca.apk` (WebView + puente a Termux) | Instala el APK y pulsa «Ejecutar en Termux» (requiere Termux de F-Droid) |
+| Termux | `termux/paginas-amarillas-ayuntamiento-de-luarca.sh` | `bash termux/paginas-amarillas-ayuntamiento-de-luarca.sh --install` · `bash termux/paginas-amarillas-ayuntamiento-de-luarca.sh --list` · `bash termux/paginas-amarillas-ayuntamiento-de-luarca.sh --run 1` |
+
+- **Espejo bidireccional automático:** GitHub: https://github.com/BENDER35/paginas-amarillas-ayuntamiento-de-luarca · GitLab: https://gitlab.com/BENDER_5000/paginas-amarillas-ayuntamiento-de-luarca
+- GitLab → GitHub: *push mirror* nativo de GitLab (Settings → Repository → Mirroring) + respaldo `mirror-pull-gitlab.yml`.
+- GitHub → GitLab: workflow `mirror-to-gitlab.yml` + `scripts/mirror.sh --to gitlab` (sin `--force`; si diverge, avisa).
+- Verificar sin escribir: `bash scripts/mirror.sh --to gitlab --verify` y `bash scripts/mirror.sh --to github --verify`.
+- Detalle completo y comandos de compilación: [`PLATAFORMAS.md`](PLATAFORMAS.md).
+<!-- PLATAFORMAS:FIN -->
