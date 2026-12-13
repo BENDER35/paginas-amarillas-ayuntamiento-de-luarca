@@ -16,7 +16,9 @@
       "web": "https://www.valdes.es",
       "horario": "Confirmar en el teléfono general o en la web municipal",
       "notas": "Teléfono y correo publicados en www.valdes.es/contacto. Para un servicio concreto, pida que le deriven la llamada o el correo.",
-      "palabrasClave": "ayuntamiento valdes luarca alcaldia general contacto telefono plaza alfonso sabio concejo es"
+      "palabrasClave": "ayuntamiento valdes luarca alcaldia general contacto telefono plaza alfonso sabio concejo es",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "sede-electronica-valdes",
@@ -31,7 +33,9 @@
       "web": "https://ayuntamientodevaldes.sede.e-ayuntamiento.es",
       "horario": "Disponible en línea; confirmar trámites en la propia sede",
       "notas": "En la sede electrónica se pueden consultar, entre otros, las actas del Pleno y los edictos municipales.",
-      "palabrasClave": "sede electronica tramites online edictos actas pleno tablon anuncios certificado empadronamiento"
+      "palabrasClave": "sede electronica tramites online edictos actas pleno tablon anuncios certificado empadronamiento",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "proteccion-datos-valdes",
@@ -46,7 +50,9 @@
       "web": "https://www.valdes.es",
       "horario": "Atención por correo electrónico",
       "notas": "Correo indicado en el aviso de protección de datos del formulario de contacto de valdes.es para derechos de acceso, rectificación, supresión, limitación y oposición.",
-      "palabrasClave": "proteccion datos dpo delegado privacidad rgpd lopdgdd derechos acceso rectificacion supresion"
+      "palabrasClave": "proteccion datos dpo delegado privacidad rgpd lopdgdd derechos acceso rectificacion supresion",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "oscar-perez-suarez",
@@ -61,7 +67,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Atención a través de la secretaría municipal; confirmar cita por teléfono",
       "notas": "Preside la corporación municipal (2023-2027) y la Junta de Gobierno Local, según el organigrama municipal.",
-      "palabrasClave": "alcalde alcalde-presidente oscar perez suarez presidente corporacion gobierno local psoe socialista"
+      "palabrasClave": "alcalde alcalde-presidente oscar perez suarez presidente corporacion gobierno local psoe socialista",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "maria-sandra-gil-lopez",
@@ -76,7 +84,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar cita a través del teléfono general",
       "notas": "Delegación según organigrama (Resolución de Alcaldía 3/2026). La página de corporación la cita como primera teniente de alcalde y portavoz.",
-      "palabrasClave": "maria sandra gil lopez teniente alcalde portavoz servicios sociales personal concejala delegada psoe"
+      "palabrasClave": "maria sandra gil lopez teniente alcalde portavoz servicios sociales personal concejala delegada psoe",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "ismael-gonzalez-suarez",
@@ -91,7 +101,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar cita a través del teléfono general",
       "notas": "Delegación según organigrama (Resolución de Alcaldía 3/2026); forma parte de la Junta de Gobierno Local.",
-      "palabrasClave": "ismael gonzalez suarez hacienda promocion economica turismo empleo proyectos estrategicos ciencia innovacion teniente junta gobierno psoe"
+      "palabrasClave": "ismael gonzalez suarez hacienda promocion economica turismo empleo proyectos estrategicos ciencia innovacion teniente junta gobierno psoe",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "clara-maria-garcia-perez",
@@ -106,7 +118,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar cita a través del teléfono general",
       "notas": "Delegación según organigrama (Resolución de Alcaldía 3/2026). Teniente de alcalde según la página de corporación.",
-      "palabrasClave": "clara maria garcia perez cultura educacion infancia juventud deporte salud igualdad teniente concejala psoe"
+      "palabrasClave": "clara maria garcia perez cultura educacion infancia juventud deporte salud igualdad teniente concejala psoe",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "jesus-manuel-fernandez-fernandez",
@@ -121,7 +135,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar cita a través del teléfono general",
       "notas": "Adjunto a la Alcaldía según organigrama (Resolución de Alcaldía 3/2026); segundo teniente de alcalde según la página de corporación.",
-      "palabrasClave": "jesus manuel fernandez fernandez adjunto alcaldia teniente concejal psoe"
+      "palabrasClave": "jesus manuel fernandez fernandez adjunto alcaldia teniente concejal psoe",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "patricia-neira-fernandez",
@@ -136,7 +152,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar cita a través del teléfono general",
       "notas": "Delegación según organigrama (Resolución de Alcaldía 3/2026).",
-      "palabrasClave": "patricia neira fernandez montes desarrollo rural campo concejala psoe"
+      "palabrasClave": "patricia neira fernandez montes desarrollo rural campo concejala psoe",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "jesus-fernandez-garcia",
@@ -151,7 +169,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar cita a través del teléfono general",
       "notas": "Adjunto a la Alcaldía según organigrama (Resolución de Alcaldía 3/2026).",
-      "palabrasClave": "jesus fernandez garcia adjunto alcaldia concejal psoe sendas"
+      "palabrasClave": "jesus fernandez garcia adjunto alcaldia concejal psoe sendas",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "andrea-magdaleno-perez",
@@ -166,7 +186,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar cita a través del teléfono general",
       "notas": "Delegación según organigrama (Resolución de Alcaldía 3/2026).",
-      "palabrasClave": "andrea magdaleno perez comercio ferias mercados concejala psoe"
+      "palabrasClave": "andrea magdaleno perez comercio ferias mercados concejala psoe",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "jesus-fernandez-mendez",
@@ -181,7 +203,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar cita a través del teléfono general",
       "notas": "Adjunto a la Alcaldía según organigrama (Resolución de Alcaldía 3/2026).",
-      "palabrasClave": "jesus fernandez mendez menendez adjunto alcaldia concejal psoe obras medioambiente"
+      "palabrasClave": "jesus fernandez mendez menendez adjunto alcaldia concejal psoe obras medioambiente",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "silvia-garcia-menendez",
@@ -196,7 +220,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar cita a través del teléfono general",
       "notas": "Delegación según organigrama (Resolución de Alcaldía 3/2026).",
-      "palabrasClave": "silvia garcia menendez vivienda viviendas sociales concejala psoe igualdad"
+      "palabrasClave": "silvia garcia menendez vivienda viviendas sociales concejala psoe igualdad",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "carlos-fernandez-fernandez",
@@ -211,7 +237,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar cita a través del teléfono general",
       "notas": "Delegación según organigrama (Resolución de Alcaldía 3/2026); forma parte de la Junta de Gobierno Local.",
-      "palabrasClave": "carlos fernandez fernandez obras servicios alcaldias barrio concejal junta gobierno psoe"
+      "palabrasClave": "carlos fernandez fernandez obras servicios alcaldias barrio concejal junta gobierno psoe",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "angeles-olvido-garcia-rodriguez",
@@ -226,7 +254,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar cita a través del teléfono general",
       "notas": "Delegación según organigrama (Resolución de Alcaldía 3/2026).",
-      "palabrasClave": "angeles olvido garcia rodriguez asociacionismo festejos fiestas concejala psoe"
+      "palabrasClave": "angeles olvido garcia rodriguez asociacionismo festejos fiestas concejala psoe",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "maria-bueno-redruello",
@@ -241,7 +271,9 @@
       "web": "https://www.valdes.es/pleno-y-corporacion-municipal",
       "horario": "Confirmar cita a través del teléfono general",
       "notas": "Portavoz del Grupo Municipal Popular en la corporación (2023-2027).",
-      "palabrasClave": "maria bueno redruello portavoz popular pp concejala oposicion"
+      "palabrasClave": "maria bueno redruello portavoz popular pp concejala oposicion",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "jose-modesto-vallejo-ibanez",
@@ -256,7 +288,9 @@
       "web": "https://www.valdes.es/pleno-y-corporacion-municipal",
       "horario": "Confirmar cita a través del teléfono general",
       "notas": "Concejal del Grupo Municipal Popular en la corporación (2023-2027).",
-      "palabrasClave": "jose modesto vallejo ibanez popular pp concejal oposicion"
+      "palabrasClave": "jose modesto vallejo ibanez popular pp concejal oposicion",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "victor-manuel-berdasco-bardo",
@@ -271,7 +305,9 @@
       "web": "https://www.valdes.es/pleno-y-corporacion-municipal",
       "horario": "Confirmar cita a través del teléfono general",
       "notas": "Concejal del Grupo Municipal Popular en la corporación (2023-2027).",
-      "palabrasClave": "victor manuel berdasco bardo popular pp concejal oposicion"
+      "palabrasClave": "victor manuel berdasco bardo popular pp concejal oposicion",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "silvia-elena-martinez-perez",
@@ -286,7 +322,9 @@
       "web": "https://www.valdes.es/pleno-y-corporacion-municipal",
       "horario": "Confirmar cita a través del teléfono general",
       "notas": "Concejala del Grupo Municipal Popular en la corporación (2023-2027).",
-      "palabrasClave": "silvia elena martinez perez popular pp concejala oposicion"
+      "palabrasClave": "silvia elena martinez perez popular pp concejala oposicion",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "maria-del-carmen-rodriguez-fernandez",
@@ -301,7 +339,9 @@
       "web": "https://www.valdes.es/pleno-y-corporacion-municipal",
       "horario": "Confirmar cita a través del teléfono general",
       "notas": "Portavoz de Foro Asturias en la corporación (2023-2027).",
-      "palabrasClave": "maria del carmen rodriguez fernandez foro asturias portavoz concejala oposicion"
+      "palabrasClave": "maria del carmen rodriguez fernandez foro asturias portavoz concejala oposicion",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "serv-hacienda",
@@ -316,7 +356,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar en el teléfono general o en la sede electrónica",
       "notas": "Pida derivación al servicio de Hacienda. Delegación según organigrama (Resolución de Alcaldía 3/2026).",
-      "palabrasClave": "hacienda impuestos tasas presupuesto economia finanzas pagos recibos"
+      "palabrasClave": "hacienda impuestos tasas presupuesto economia finanzas pagos recibos",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "serv-personal",
@@ -331,7 +373,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar en el teléfono general o en la sede electrónica",
       "notas": "Empleo público y personal municipal: consulte también la sección de empleo en valdes.es.",
-      "palabrasClave": "personal empleo publico trabajo funcionarios bolsa empleo oposicion seleccion"
+      "palabrasClave": "personal empleo publico trabajo funcionarios bolsa empleo oposicion seleccion",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "serv-servicios-sociales",
@@ -346,7 +390,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar cita en el teléfono general",
       "notas": "Ayuda a domicilio, teleasistencia y prestaciones sociales se gestionan desde este ámbito; confirme el procedimiento antes de acudir.",
-      "palabrasClave": "servicios sociales ayuda domicilio sad teleasistencia tad dependencia prestaciones bienestar"
+      "palabrasClave": "servicios sociales ayuda domicilio sad teleasistencia tad dependencia prestaciones bienestar",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "serv-cultura-educacion-deporte",
@@ -361,7 +407,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar en el teléfono general",
       "notas": "Incluye cultura, biblioteca, educación, infancia y juventud, deportes, salud pública e igualdad según el organigrama 2026.",
-      "palabrasClave": "cultura educacion infancia juventud deporte salud igualdad biblioteca casa cultura piscina actividades"
+      "palabrasClave": "cultura educacion infancia juventud deporte salud igualdad biblioteca casa cultura piscina actividades",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "serv-promocion-turismo-empleo",
@@ -376,7 +424,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar en el teléfono general",
       "notas": "Promoción del concejo, turismo, empleo y proyectos estratégicos según el organigrama 2026.",
-      "palabrasClave": "promocion economica turismo empleo proyectos estrategicos energia ciencia innovacion empresas autonomos"
+      "palabrasClave": "promocion economica turismo empleo proyectos estrategicos energia ciencia innovacion empresas autonomos",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "serv-desarrollo-rural-montes",
@@ -391,7 +441,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar en el teléfono general",
       "notas": "Montes, caminos rurales y desarrollo del medio rural según el organigrama 2026.",
-      "palabrasClave": "montes desarrollo rural campo caminos rural ganaderia agricultura parroquias"
+      "palabrasClave": "montes desarrollo rural campo caminos rural ganaderia agricultura parroquias",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "serv-comercio-ferias-mercados",
@@ -406,7 +458,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar en el teléfono general",
       "notas": "Comercio local, ferias y mercados según el organigrama 2026.",
-      "palabrasClave": "comercio ferias mercados mercadillo tiendas comercio local"
+      "palabrasClave": "comercio ferias mercados mercadillo tiendas comercio local",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "serv-obras-alcaldias-barrio",
@@ -421,7 +475,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar en el teléfono general",
       "notas": "Obras, servicios municipales y alcaldías de barrio según el organigrama 2026.",
-      "palabrasClave": "obras servicios alcaldias barrio mantenimiento vias alumbrado urbanismo"
+      "palabrasClave": "obras servicios alcaldias barrio mantenimiento vias alumbrado urbanismo",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "serv-vivienda-social",
@@ -436,7 +492,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar cita en el teléfono general",
       "notas": "Viviendas sociales según el organigrama 2026; confirme requisitos y citas antes de acudir.",
-      "palabrasClave": "vivienda viviendas sociales alquiler social casa hogar"
+      "palabrasClave": "vivienda viviendas sociales alquiler social casa hogar",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     },
     {
       "id": "serv-asociacionismo-festejos",
@@ -451,7 +509,9 @@
       "web": "https://www.valdes.es/organigrama",
       "horario": "Confirmar en el teléfono general",
       "notas": "Asociaciones vecinales y festejos según el organigrama 2026.",
-      "palabrasClave": "asociacionismo festejos fiestas asociaciones vecinos celebraciones"
+      "palabrasClave": "asociacionismo festejos fiestas asociaciones vecinos celebraciones",
+      "email_verificacion": "ok_mx",
+      "linkedin": ""
     }
   ]
 }
